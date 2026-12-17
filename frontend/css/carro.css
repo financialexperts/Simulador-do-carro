@@ -27,8 +27,11 @@
 .parte--2,.cstatus__item--2,.split__item--2,.split__part--2{--c:var(--medio);--cs:var(--medio-soft);--cb:var(--p2);--on:var(--on-p2)}
 
 /* ---------- A abertura ---------- */
-.cintro{margin-top:40px;padding:30px}
+/* o texto à esquerda e o carro à direita (no celular ele vira um desenho
+   pequeno no canto, com o título ao lado) */
+.cintro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:20px 36px;align-items:center;margin-top:40px;padding:30px}
 .cintro__text{min-width:0}
+.cintro__carro{order:1;display:block;width:100%;height:auto}
 .cintro h1{margin-top:14px;font-size:clamp(26px,4.2vw,40px);line-height:1.08;max-width:15ch}
 
 /* o que fazer, em 3 linhas */
@@ -242,6 +245,8 @@
 
 /* ---------- Responsive ---------- */
 @media (max-width:900px){
+  .cintro{display:flow-root}
+  .cintro__carro{float:right;width:38%;max-width:270px;margin:0 0 6px 14px}
   .cintro h1{max-width:none}
   /* as partes uma embaixo da outra */
   .partes{grid-template-columns:minmax(0,1fr)}
