@@ -275,7 +275,7 @@
 @media (max-width:560px){
   /* a etiqueta não cabe ao lado do carro: ele fica ao lado do título */
   .cintro{position:relative}
-  .cintro__carro{float:none;position:absolute;top:52px;right:12px;width:37%;max-width:150px;margin:0}
+  .cintro__carro{float:none;position:absolute;top:48px;right:12px;width:35%;max-width:124px;margin:0}
   .cintro h1{max-width:60%}
   /* o título ao lado do quadrinho, e o aviso de onde está guardado
      embaixo dele */
